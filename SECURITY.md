@@ -2,8 +2,9 @@
 
 ## Reporting a vulnerability
 
-Please report security issues privately by emailing
-**sungurerdim@gmail.com** rather than opening a public issue. Include:
+Please report security issues privately through a
+[GitHub security advisory](https://github.com/sungurerdim/aicodermap/security/advisories/new)
+rather than opening a public issue. Include:
 
 - A clear description of the issue
 - Steps to reproduce or a proof-of-concept

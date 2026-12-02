@@ -96,4 +96,4 @@ Four converging factors:
 
 🔗 **Repo:** github.com/sungurerdim/aicodermap (soon)
 🔗 **Live:** sungurerdim.github.io/aicodermap (soon)
-✉️ **Sungur Erdim** · sungurerdim@gmail.com
+✉️ **Sungur Erdim** · github.com/sungurerdim

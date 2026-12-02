@@ -341,4 +341,4 @@ MIT — see [LICENSE](./LICENSE). Code and data are public; attribution apprecia
 
 A reusable Claude Code skill + research-agent template — domain-agnostic, cloneable to other tracker projects.
 
-**Author:** [Sungur Erdim](https://github.com/sungurerdim) · sungurerdim@gmail.com
+**Author:** [Sungur Erdim](https://github.com/sungurerdim)
